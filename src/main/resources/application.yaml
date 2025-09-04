@@ -1,0 +1,7 @@
+app:
+  filters:
+    - "age > 25"
+    - "address.city == 'Bangalore'"
+    - "orders.?[amount > 500].size() > 0"
+    - "contacts.?[type == 'email' and value matches '.*@gmail.com'].size() > 0"
+    - "hobbies.?[{'photography', 'reading', 'traveling'}.contains(#this)].size() > 0"
